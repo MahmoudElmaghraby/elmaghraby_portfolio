@@ -42,7 +42,8 @@ export const experience = [
     role: "Flutter Software Engineer",
     company: "SIT",
     period: "08/2026 – Present",
-    detail: "Built the Ithnain diabetes care & coaching app (patient + coach) single-handedly.",
+    detail:
+      "Built the Ithnain diabetes care & coaching app (patient + coach) single-handedly, and contributed to GLX, a multi-role car-wash & POS platform for Alsaifco.",
     current: true,
   },
   {
@@ -96,6 +97,52 @@ export const projects = [
     appStore: null,
     playStore: "https://play.google.com/store/apps/details?id=com.sitksa.sokkari",
     iosStatus: "iOS release in progress",
+  },
+  {
+    id: "glx",
+    title: "GLX",
+    subtitle:
+      "Multi-role car wash & auto-care platform: Customers, Staff, and Branch Managers",
+    badge: "Featured · Multi-Platform POS",
+    featured: true,
+    description:
+      "Multi-role car wash & auto-care management platform built at SIT for Alsaifco (Saudi Arabia), powering Customers, Staff/Technicians, and Branch Managers from a single Flutter codebase across Android, iOS, and Windows Desktop POS. Contributed as a Flutter Software Engineer on the team (Aug 2026 – Present). 48 feature modules (22 Admin/Manager, 12 Customer, 3 Staff, 11 Shared) and 126 screens across 102 routes.",
+    highlights: [
+      "Single Clean Architecture Flutter codebase serving Customers (Android & iOS), Technicians/Staff, and Branch Managers including a Windows Desktop POS .exe release.",
+      "ZATCA (Saudi e-invoicing) financial reporting with tax-accurate pre-tax/VAT/post-tax discount reconciliation and Excel/PDF exports (syncfusion_flutter_xlsio, pdf).",
+      "Hardware POS thermal receipt printing (Sunmi & Bluetooth/USB ESC/POS) with QR code generation.",
+      "56-type role-aware FCM + local notification deep-linking engine (foreground, background, cold-start) backed by 24 unit tests.",
+      "Flexible car-wash gifting, wash packages & subscription balance tracking, loyalty program, promo coupons, and online checkout.",
+    ],
+    stats: [
+      { value: "48", label: "Feature modules" },
+      { value: "126", label: "Screens" },
+      { value: "63", label: "Cubits/Blocs" },
+      { value: "136+", label: "API endpoints" },
+      { value: "3", label: "Platforms" },
+    ],
+    tags: [
+      "Flutter",
+      "Clean Architecture",
+      "Cubit/BLoC",
+      "Windows Desktop POS",
+      "ZATCA Reports",
+      "Thermal Printing",
+      "FCM Deep-Linking",
+      "REST API",
+      "AR/EN RTL",
+    ],
+    icon: "/images/glx-icon.png",
+    images: [
+      "/images/glx-1.webp",
+      "/images/glx-2.webp",
+      "/images/glx-3.webp",
+      "/images/glx-4.webp",
+      "/images/glx-5.webp",
+      "/images/glx-6.webp",
+    ],
+    appStore: "https://apps.apple.com/sa/app/id6785399196",
+    playStore: "https://play.google.com/store/apps/details?id=com.sitksa.glx_wash",
   },
   {
     id: "family-park",
