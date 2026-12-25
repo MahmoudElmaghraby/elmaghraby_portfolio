@@ -43,7 +43,7 @@ export const experience = [
     company: "SIT",
     period: "08/2026 – Present",
     detail:
-      "Built the Ithnain diabetes care & coaching app (patient + coach) single-handedly, and contributed to GLX, a multi-role car-wash & POS platform for Alsaifco.",
+      "Built the Ithnain diabetes care & coaching app (patient + coach) single-handedly, and contributed to GLX, Alsaifco's multi-role car-wash platform on Android, iOS & Windows Desktop POS: 4jawaly SMS, 56-type deep-linking, ZATCA reports & Arabic thermal printing.",
     current: true,
   },
   {
@@ -102,17 +102,18 @@ export const projects = [
     id: "glx",
     title: "GLX",
     subtitle:
-      "Multi-role car wash & auto-care platform: Customers, Staff, and Branch Managers",
+      "3 roles in one codebase: Customers, Technicians, and Admin / Branch Managers",
     badge: "Featured · Multi-Platform POS",
     featured: true,
     description:
-      "Multi-role car wash & auto-care management platform built at SIT for Alsaifco (Saudi Arabia), powering Customers, Staff/Technicians, and Branch Managers from a single Flutter codebase across Android, iOS, and Windows Desktop POS. Contributed as a Flutter Software Engineer on the team (Aug 2026 – Present). 48 feature modules (22 Admin/Manager, 12 Customer, 3 Staff, 11 Shared) and 126 screens across 102 routes.",
+      "Multi-role car wash & auto-care management platform built at SIT for Alsaifco (Saudi Arabia). Contributed as a Flutter Software Engineer on the team (Aug 2026 – Present). One Flutter codebase serves System Admin & Branch Managers, Technicians/Staff, and Customers across Android, iOS, and Windows Desktop POS. 48 feature modules (22 Admin/Manager, 12 Customer, 3 Staff, 11 Shared), 126 screens, 102 routes, 63 Cubits/Blocs, and 136+ REST APIs.",
     highlights: [
-      "Single Clean Architecture Flutter codebase serving Customers (Android & iOS), Technicians/Staff, and Branch Managers including a Windows Desktop POS .exe release.",
-      "ZATCA (Saudi e-invoicing) financial reporting with tax-accurate pre-tax/VAT/post-tax discount reconciliation and Excel/PDF exports (syncfusion_flutter_xlsio, pdf).",
-      "Hardware POS thermal receipt printing (Sunmi & Bluetooth/USB ESC/POS) with QR code generation.",
-      "56-type role-aware FCM + local notification deep-linking engine (foreground, background, cold-start) backed by 24 unit tests.",
-      "Flexible car-wash gifting, wash packages & subscription balance tracking, loyalty program, promo coupons, and online checkout.",
+      "System Admin & Branch Managers: mobile plus a standalone Windows Desktop POS (.exe) with 22 admin modules covering POS checkout, branches, tracks, employees, corporate contracts & invoices, coupons, and ZATCA reports.",
+      "Technicians / Staff: live wash queue management and real-time car-wash status transitions (pending → in progress → completed), wash track assignments, live client/vehicle lookup, and gift-redemption approvals.",
+      "Customers (Android & iOS): multi-vehicle booking, GPS nearest-branch discovery, flexible wash gifting, subscription packages, loyalty rewards, and auto-care store checkout.",
+      "4jawaly SMS integration (backend-driven): powers phone OTP authentication and automated admin coupon SMS dispatch, with live delivery status feedback in the Admin UI.",
+      "Lifecycle-safe notification deep-linking: a unit-tested NotificationRouteResolver (24 unit tests) on go_router (102 named routes) + FCM maps 56 notification types per role across foreground, background, and cold-start, with pending-payload buffering, Splash/Login race-condition guards, and on-demand API hydration before opening detail screens.",
+      "Arabic RTL thermal printing & ZATCA e-invoicing: solves Arabic RTL shaping on ESC/POS thermal printers (Sunmi & USB/Bluetooth) via widget-screenshot receipt rendering with embedded ZATCA QR codes, plus ZATCA tax-reconciled financial reports (pre-tax/VAT/post-tax discount math) with Excel (Syncfusion XlsIO) and PDF exports.",
     ],
     stats: [
       { value: "48", label: "Feature modules" },
@@ -126,9 +127,10 @@ export const projects = [
       "Clean Architecture",
       "Cubit/BLoC",
       "Windows Desktop POS",
+      "4jawaly SMS",
+      "Deep Linking",
       "ZATCA Reports",
       "Thermal Printing",
-      "FCM Deep-Linking",
       "REST API",
       "AR/EN RTL",
     ],
