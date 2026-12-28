@@ -42,7 +42,7 @@ export const experience = [
   {
     role: "Flutter Software Engineer",
     company: "SIT",
-    period: "08/2026 – Present",
+    period: "08/2026 - Present",
     detail:
       "Built the Ithnain diabetes care & coaching app (patient + coach) single-handedly, and contributed to GLX, Alsaifco's multi-role car-wash platform on Android, iOS & Windows Desktop POS: 4jawaly SMS, 56-type deep-linking, ZATCA reports & Arabic thermal printing.",
     current: true,
@@ -50,7 +50,7 @@ export const experience = [
   {
     role: "Flutter Software Engineer",
     company: "Sadara Investments",
-    period: "02/2024 – 07/2026",
+    period: "02/2024 - 07/2026",
     detail: "Flutter engineering for investment products.",
     current: false,
   },
@@ -64,7 +64,7 @@ export const experience = [
   {
     role: "Software Engineer",
     company: "Defense Ministry",
-    period: "11/2021 – 10/2023",
+    period: "11/2021 - 10/2023",
     detail: "Egyptian Armed Forces.",
     current: false,
   },
@@ -107,7 +107,7 @@ export const projects = [
     badge: "Featured · Multi-Platform POS",
     featured: true,
     description:
-      "Multi-role car wash & auto-care management platform built at SIT for Alsaifco (Saudi Arabia). Contributed as a Flutter Software Engineer on the team (Aug 2026 – Present). One Flutter codebase serves System Admin & Branch Managers, Technicians/Staff, and Customers across Android, iOS, and Windows Desktop POS. 48 feature modules (22 Admin/Manager, 12 Customer, 3 Staff, 11 Shared), 126 screens, 102 routes, 63 Cubits/Blocs, and 136+ REST APIs.",
+      "Multi-role car wash & auto-care management platform built at SIT for Alsaifco (Saudi Arabia). Contributed as a Flutter Software Engineer on the team (Aug 2026 - Present). One Flutter codebase serves System Admin & Branch Managers, Technicians/Staff, and Customers across Android, iOS, and Windows Desktop POS. 48 feature modules (22 Admin/Manager, 12 Customer, 3 Staff, 11 Shared), 126 screens, 102 routes, 63 Cubits/Blocs, and 136+ REST APIs.",
     highlights: [
       "System Admin & Branch Managers: mobile plus a standalone Windows Desktop POS (.exe) with 22 admin modules covering POS checkout, branches, tracks, employees, corporate contracts & invoices, coupons, and ZATCA reports.",
       "Technicians / Staff: live wash queue management and real-time car-wash status transitions (pending → in progress → completed), wash track assignments, live client/vehicle lookup, and gift-redemption approvals.",
@@ -184,8 +184,16 @@ export const teachingRecord = [
 ] as const;
 
 export const teachingCourse = {
-  label: "Flutter course in Arabic — 149 lessons",
+  title: "Flutter Course in Arabic",
   url: "https://youtube.com/@mahmoudelmaghraby515",
+  handle: "youtube.com/@mahmoudelmaghraby515",
+  cover: "/images/flutter-course-cover.jpg",
+  coverWidth: 2560,
+  coverHeight: 1440,
+  lessons: 149,
+  summary:
+    "A complete Flutter course in Arabic: 149 short lessons, free on YouTube, built for absolute beginners. One topic and one runnable example per lesson, from Dart basics to a working Flutter app.",
+  tags: ["Dart", "Flutter", "BLoC", "Firebase"],
 } as const;
 
 export const mentorshipMetrics = [
