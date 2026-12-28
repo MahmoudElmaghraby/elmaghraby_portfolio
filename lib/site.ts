@@ -7,6 +7,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/elmaghraby515/",
   github: "https://github.com/mahmoudelmaghraby",
   cv: "/Mahmoud-Elmaghraby-CV.pdf",
+  teachingCv: "/Mahmoud-Elmaghraby-Teaching-CV.pdf",
   availability: "Open for High-Impact Projects / SaaS Consulting",
 } as const;
 
@@ -172,6 +173,20 @@ export const projects = [
     playStore: "https://play.google.com/store/apps/details?id=com.sadara.banzintyapps",
   },
 ] as const;
+
+export const teachingCredential =
+  "Judge at the Afro-Asian Forum for Innovation and Technology (AAFFIAT) for three consecutive years, including the Software Leaders category; a technical judge on the Mobile App Hackathon and Sustainability track at the 9th edition; and coach of the Nile Schools teams that took every first place in the Mobile Development track.";
+
+export const teachingRecord = [
+  "Teaching programming, Android and Flutter since 2024 to adults, university students and children.",
+  "Runs Scratch and MIT App Inventor tracks for school-age students, and mentors the teams that enter the forum's competitions.",
+  "Judged the Gaming and Software tracks at the February qualifiers; the students he coached went on to represent Egypt at the international finals in Aswan.",
+] as const;
+
+export const teachingCourse = {
+  label: "Flutter course in Arabic — 149 lessons",
+  url: "https://youtube.com/@mahmoudelmaghraby515",
+} as const;
 
 export const mentorshipMetrics = [
   { mark: "🥇", value: "1st Place", label: "Winning Team Mentored" },
