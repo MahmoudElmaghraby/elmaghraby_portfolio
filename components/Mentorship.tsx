@@ -124,14 +124,57 @@ export function Mentorship() {
             <p className="mt-2 font-mono text-[10px] tracking-[0.1em] text-zinc-500 uppercase">
               Teaching &amp; instructing profile · 1-page PDF
             </p>
-            <a
-              href={teachingCourse.url}
-              target="_blank"
-              rel="noreferrer"
-              className="mt-4 inline-block text-sm text-[#10b981] underline decoration-[#10b981]/40 underline-offset-4 transition-colors hover:text-white"
-            >
-              {teachingCourse.label} ↗
-            </a>
+          </div>
+        </div>
+
+        <div className="mt-4 overflow-hidden rounded-2xl border border-[#27272a] bg-[#0a0a0a]">
+          <div className="grid lg:grid-cols-[1.05fr_1fr]">
+            <div className="relative min-h-[220px] lg:min-h-0">
+              <Image
+                src={teachingCourse.cover}
+                alt="Flutter Course in Arabic cover: 149 short lessons, free on YouTube"
+                width={teachingCourse.coverWidth}
+                height={teachingCourse.coverHeight}
+                sizes="(min-width: 1024px) 560px, 100vw"
+                className="h-full w-full object-cover"
+              />
+              <span className="absolute top-3 left-3 rounded-full border border-[#10b981]/40 bg-black/60 px-3 py-1 font-mono text-[10px] tracking-[0.14em] text-[#10b981] uppercase backdrop-blur-md">
+                Free course
+              </span>
+            </div>
+            <div className="flex flex-col justify-center p-6 sm:p-7">
+              <p className="font-mono text-[11px] tracking-[0.22em] text-[#10b981] uppercase">
+                Course author · {teachingCourse.lessons} lessons
+              </p>
+              <h3 className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
+                {teachingCourse.title}
+              </h3>
+              <p className="mt-3 text-sm leading-6 text-zinc-300">{teachingCourse.summary}</p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {teachingCourse.tags.map((tag) => (
+                  <li
+                    key={tag}
+                    className="rounded-full border border-white/10 px-3 py-1 font-mono text-[10px] tracking-[0.14em] text-zinc-300 uppercase"
+                  >
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+                <a
+                  href={teachingCourse.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#10b981] bg-[#10b981] px-5 py-2.5 font-mono text-[11px] tracking-[0.14em] text-black uppercase transition-opacity hover:opacity-90"
+                >
+                  <span aria-hidden="true" className="h-0 w-0 border-y-[5px] border-l-[8px] border-y-transparent border-l-current" />
+                  Watch the course
+                </a>
+                <span className="font-mono text-[10px] tracking-[0.1em] text-zinc-500 uppercase">
+                  {teachingCourse.handle}
+                </span>
+              </div>
+            </div>
           </div>
         </div>
 
