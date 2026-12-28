@@ -5,7 +5,16 @@ import { X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
-import { mentorship, mentorshipFilters, mentorshipMetrics, mentorshipTags } from "@/lib/site";
+import {
+  mentorship,
+  mentorshipFilters,
+  mentorshipMetrics,
+  mentorshipTags,
+  site,
+  teachingCourse,
+  teachingCredential,
+  teachingRecord,
+} from "@/lib/site";
 
 const highlights = [
   {
@@ -84,6 +93,46 @@ export function Mentorship() {
               <p className="mt-2 font-mono text-[11px] tracking-[0.16em] text-zinc-500 uppercase">{metric.label}</p>
             </div>
           ))}
+        </div>
+
+        <div className="mt-4 grid gap-5 border border-[#27272a] p-5 lg:grid-cols-[1.7fr_1fr] lg:items-center lg:gap-6">
+          <div>
+            <p className="font-mono text-[11px] tracking-[0.16em] text-[#10b981] uppercase">
+              Afro-Asian Forum for Innovation and Technology (AAFFIAT)
+            </p>
+            <p className="mt-3 text-sm leading-6 text-zinc-300">{teachingCredential}</p>
+            <ul className="mt-3 space-y-1.5 text-sm leading-6 text-zinc-400">
+              {teachingRecord.map((line) => (
+                <li key={line} className="flex gap-2">
+                  <span aria-hidden="true" className="text-[#10b981]">
+                    ·
+                  </span>
+                  <span>{line}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="border-t border-[#27272a] pt-4 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-6">
+            <p className="font-mono text-[11px] tracking-[0.16em] text-zinc-500 uppercase">Teaching profile</p>
+            <a
+              href={site.teachingCv}
+              download
+              className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#10b981] bg-[#10b981] px-4 py-2.5 font-mono text-[11px] tracking-[0.14em] text-black uppercase transition-opacity hover:opacity-90 sm:w-auto"
+            >
+              Download Teaching CV (PDF)
+            </a>
+            <p className="mt-2 font-mono text-[10px] tracking-[0.1em] text-zinc-500 uppercase">
+              Teaching &amp; instructing profile · 1-page PDF
+            </p>
+            <a
+              href={teachingCourse.url}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 inline-block text-sm text-[#10b981] underline decoration-[#10b981]/40 underline-offset-4 transition-colors hover:text-white"
+            >
+              {teachingCourse.label} ↗
+            </a>
+          </div>
         </div>
 
         <div className="mt-4 grid gap-4 lg:grid-cols-3">
