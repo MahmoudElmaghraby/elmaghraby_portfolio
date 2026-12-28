@@ -150,7 +150,8 @@ export const projects = [
   {
     id: "family-park",
     title: "Family Park app",
-    description: "Booking app using Clean Architecture, MVVM, and Cubit.",
+    description:
+      "Ticketing and park-pass app for a 70-acre family park: entry tickets, packages and activity tickets, in-app payment, and a barcode pass scanned at the gate. Built the whole app from scratch, end to end, in Flutter with Clean Architecture, MVVM and Cubit.",
     images: ["/images/family-park.jpeg", "/images/family-park-2.jpg", "/images/family-park-3.jpg"],
     appStore: "https://apps.apple.com/sa/app/id6737783001",
     playStore: "https://play.google.com/store/apps/details?id=com.sadara.familypark",
@@ -159,7 +160,7 @@ export const projects = [
     id: "safi-mart",
     title: "Safi Mart app",
     description:
-      "E-commerce platform with secure cart, payment gateway, and REST APIs via Dio.",
+      "Grocery delivery app: catalog, cart, checkout and order history, with the order delivered to the customer's address. Built the whole app from scratch, end to end, on the store's REST APIs with a payment gateway.",
     images: ["/images/safi-mart.jpeg", "/images/safi-mart-2.jpg"],
     appStore: "https://apps.apple.com/sa/app/id6456607778",
     playStore: "https://play.google.com/store/apps/details?id=com.sadara.safi",
@@ -167,7 +168,8 @@ export const projects = [
   {
     id: "banzinty",
     title: "Banzinty App",
-    description: "App with scan & pay and real-time WebSockets.",
+    description:
+      "Scan-and-pay app for a fuel-station network: pay for fuel and station-store items, find the nearest station, and collect rewards. Built the whole app from scratch, end to end, with Google Maps and live updates over WebSockets.",
     images: ["/images/banzinty-1.webp", "/images/banzinty-2.webp", "/images/banzinty-3.webp", "/images/banzinty-4.webp"],
     appStore: null,
     playStore: "https://play.google.com/store/apps/details?id=com.sadara.banzintyapps",
