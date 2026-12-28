@@ -138,9 +138,6 @@ export function Mentorship() {
                 sizes="(min-width: 1024px) 560px, 100vw"
                 className="h-full w-full object-cover"
               />
-              <span className="absolute top-3 left-3 rounded-full border border-[#10b981]/40 bg-black/60 px-3 py-1 font-mono text-[10px] tracking-[0.14em] text-[#10b981] uppercase backdrop-blur-md">
-                Free course
-              </span>
             </div>
             <div className="flex flex-col justify-center p-6 sm:p-7">
               <p className="font-mono text-[11px] tracking-[0.22em] text-[#10b981] uppercase">
